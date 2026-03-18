@@ -12,10 +12,10 @@ export default function GlassCard({ img }: { img: string }) {
         <div className="relative w-full h-full flex items-center justify-center p-4">
           <Image
             src={`/imgs/${img}`}
-            width={64}
-            height={64}
-            alt="Ridge Realty Group"
-            className="object-contain"
+            fill
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            alt="Awards"
+            className="object-contain p-2"
           />
         </div>
       </div>
